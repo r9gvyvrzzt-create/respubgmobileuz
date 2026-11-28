@@ -1,0 +1,20 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment files & private credentials (never commit)
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+*serviceAccount*.json
+*service-account*.json
+credentials*.json
+*.pem
+*.key
+
+# Local fallback runtime storage
+data/

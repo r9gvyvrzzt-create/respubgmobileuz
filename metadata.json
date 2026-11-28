@@ -1,0 +1,6 @@
+{
+  "name": "PUBG Mobile Account Recovery",
+  "description": "Independent assistance platform helping PUBG Mobile players document ownership, track recovery cases, and prepare for official KRAFTON support restoration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
